@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="What SnapSage does with your information, in plain words.">
     <title>Privacy Policy - SnapSage</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -49,6 +50,20 @@
             color: #d1d1d6;
             margin-bottom: 16px;
         }
+        h3 {
+            font-size: 18px;
+            font-weight: 600;
+            margin-top: 24px;
+            margin-bottom: 8px;
+        }
+        .short {
+            background: #1c1c1e;
+            border-radius: 16px;
+            padding: 24px 24px 8px;
+            margin-top: 24px;
+        }
+        .short h2 { margin-top: 0; }
+        strong { color: #f5f5f7; }
         ul {
             margin: 0 0 16px 24px;
             color: #d1d1d6;
@@ -57,17 +72,17 @@
             margin-bottom: 8px;
             font-size: 16px;
         }
-        a { color: #0a84ff; text-decoration: none; }
+        a { color: #4da3ff; text-decoration: underline; overflow-wrap: anywhere; }
         a:hover { text-decoration: underline; }
         footer {
             text-align: center;
             padding: 40px 0;
             border-top: 1px solid #2c2c2e;
-            color: #48484a;
+            color: #98989d;
             font-size: 13px;
         }
         footer a {
-            color: #48484a;
+            color: #98989d;
             margin: 0 12px;
         }
         footer a:hover { color: #86868b; }
@@ -83,55 +98,121 @@
 
         <section class="content">
             <h1>Privacy Policy</h1>
-            <p class="updated">Last updated: March 8, 2026</p>
+            <p class="updated">Last updated: December 26, 2026</p>
 
-            <p>SnapSage ("we", "our", "the app") is committed to protecting your privacy. This policy explains how your information is handled when you use SnapSage.</p>
+            <p>This page says what the SnapSage app does with your information. We wrote it in plain words. "We" means the developer of SnapSage.</p>
 
-            <h2>Data Storage</h2>
-            <p>All scan data, nutrition logs, DIY projects, wishlists, investigations, and preferences are stored locally on your device using Apple's SwiftData framework. We do not operate servers that store your personal data.</p>
+            <div class="short">
+                <h2>The short version</h2>
+                <ul>
+                    <li>You need no account. We do not ask for your name or email.</li>
+                    <li>Your snaps, meals, plans and lists are saved on your iPhone.</li>
+                    <li>To answer you, the app sends your photos and questions to an AI company, Anthropic. The app asks you first.</li>
+                    <li>What SnapSage reads from Apple Health stays on your iPhone. It does not go to the AI company or to us.</li>
+                    <li>We show no ads, we do not track you, and we do not sell your information.</li>
+                </ul>
+            </div>
 
-            <h2>Image Processing</h2>
-            <p>When you initiate a scan, your photos are sent to third-party AI services (OpenAI, Anthropic) for real-time analysis. These images are:</p>
+            <h2>What stays on your iPhone</h2>
+            <p>The app saves these things on your iPhone, and we cannot see them there:</p>
             <ul>
-                <li>Transmitted securely over HTTPS</li>
-                <li>Processed in real-time for the purpose of generating analysis results</li>
-                <li>Not stored permanently on external servers by SnapSage</li>
-                <li>Subject to the respective privacy policies of <a href="https://openai.com/privacy">OpenAI</a> and <a href="https://www.anthropic.com/privacy">Anthropic</a></li>
+                <li>Your photos, answers and chats</li>
+                <li>Your meals, food goals, diet and allergies</li>
+                <li>Your plans, collections and shopping lists</li>
+                <li>What the app learned about you from your snaps, and what you told it about yourself</li>
+                <li>Your settings and invite codes</li>
             </ul>
-            <p>Photos are only sent when you explicitly tap the analyze button. No images are sent automatically or in the background.</p>
+            <p>Some of this also goes to the AI company when it helps to answer you. The next part says what and when.</p>
+            <p>If you use iCloud Backup or back up your iPhone to a computer, Apple's backup can include the data of the app. The photos that the app saves are left out of the backup. Saved chats are in it, also chats about your Apple Health numbers.</p>
+            <p>Before a photo is sent, the app can use Apple's sensitive content check. This check runs on your iPhone.</p>
 
-            <h2>HealthKit Data</h2>
-            <p>If you grant permission, SnapSage reads health data (such as weight, height, and activity levels) from Apple HealthKit to personalize nutrition insights. This data is:</p>
+            <h2>What goes to the AI company</h2>
+            <p>SnapSage uses the AI of <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>. Before the first photo or question goes there, the app asks for your permission. If you say no, nothing is sent to Anthropic.</p>
+            <p>After your yes, the app sends what it needs for the answer:</p>
             <ul>
-                <li>Used only within the app for personalization</li>
-                <li>Never shared with third parties</li>
-                <li>Never sent off your device</li>
-                <li>Never used for advertising or marketing</li>
+                <li>The photos that you take or pick for a snap, and barcodes in them. A small photo from your library is sent as it is, so it can still hold the place and time where you took it</li>
+                <li>Your notes and your questions in Ask, with earlier messages of the same chat</li>
+                <li>For food: your allergies, your diet, your calorie goal and what you logged</li>
+                <li>What the app knows from your past snaps, meals, plans and lists, and what you told it about yourself, if it helps the answer</li>
+                <li>The day of the week, the hour and the season</li>
+                <li>For a 3D model of a plan: the title, steps and parts of the plan, its size, and its photo if there is one</li>
             </ul>
+            <p>The AI can also search the web to answer a question, for example about a price. The search words come from your question.</p>
+            <p>Some questions in Ask are answered by Apple's AI on your iPhone. Those questions do not go to Anthropic.</p>
+            <p>Please do not put things in a photo or a question that you do not want to send, such as documents, passwords or the faces of other people.</p>
 
-            <h2>Data Collection</h2>
-            <p>SnapSage does not collect, store, or share personal information with third parties. Specifically:</p>
+            <h3>How long Anthropic keeps it</h3>
+            <p>Anthropic says that it deletes what it gets from apps like ours within 30 days. It can keep it longer if the law says so, or if its safety systems find a possible break of its rules. Then it can keep the content for up to 2 years, and safety scores for up to 7 years. Anthropic says that it does not use this data to train its AI unless the customer allows it. Read more: <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">how long Anthropic keeps data</a> and <a href="https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training">if Anthropic trains its AI with it</a>.</p>
+
+            <h2>Our server</h2>
+            <p>Your photos and questions go to Anthropic through our own small server, over a secure connection. The server runs at <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>. It passes them on and does not save your photos, your questions or the answers.</p>
+            <p>The server keeps a little to stop misuse:</p>
             <ul>
-                <li>We do not use analytics or advertising SDKs</li>
-                <li>We do not track you across apps or websites</li>
-                <li>We do not create user profiles on our servers</li>
-                <li>We do not sell or share data with data brokers</li>
+                <li>A key that Apple's App Attest made for the app on your iPhone, and how many requests it sent. It shows that a real copy of SnapSage is asking. It has no name and no email. It has no fixed end date today.</li>
+                <li>If this check does not work, a count for your internet address. We delete it 24 hours after the last request.</li>
+            </ul>
+            <p>Cloudflare can also keep technical logs for up to 7 days, such as the time and the internet address of a request. These logs do not have your photos or your text.</p>
+
+            <h2>Apple Health</h2>
+            <p>You choose if SnapSage may use Apple Health, and which numbers. If you allow it, the app can read:</p>
+            <ul>
+                <li>Steps, active calories, workouts, sleep and resting heart rate</li>
+                <li>Weight, height, sex and date of birth</li>
+                <li>Calories, protein, carbs and fat</li>
+            </ul>
+            <p>The app uses them to show your day and your week, and to answer your health questions on your iPhone. It does not send what it reads from Apple Health to Anthropic, to us or to anybody else. It does not use it for ads or marketing.</p>
+            <p>If you want, the app writes the calories, protein, carbs and fat of your meals to Apple Health.</p>
+            <p>What you type or photograph yourself is different. A meal, an allergy or a health question that you write in the app can go to Anthropic, as the part above says.</p>
+            <p>You can change this at any time in the iPhone Settings, under Privacy &amp; Security, Health, SnapSage.</p>
+
+            <h2>Camera, photos and voice</h2>
+            <ul>
+                <li><strong>Camera:</strong> only to take your snaps.</li>
+                <li><strong>Photo library:</strong> the app gets only the photos that you pick.</li>
+                <li><strong>Microphone:</strong> only while you speak a question. Apple's speech recognition turns your voice into text, on your iPhone if it can do that for your language. If not, the sound goes to Apple. The app does not save the sound.</li>
             </ul>
 
-            <h2>In-App Purchases</h2>
-            <p>Subscription purchases are managed entirely by Apple's StoreKit framework. We do not process, store, or have access to your payment information.</p>
+            <h2>Links and other apps</h2>
+            <ul>
+                <li><strong>A link that you give in the app:</strong> your iPhone opens the page itself, so that website sees your internet address, as with a browser. The text of the page and its address go to Anthropic with your question.</li>
+                <li><strong>Buttons that open a search or a map:</strong> they open Google, Facebook Marketplace or Apple Maps with the search words. After that, the rules of that company apply. SnapSage does not ask for your location.</li>
+                <li><strong>Send feedback:</strong> this opens a Google form. We get what you write there.</li>
+            </ul>
 
-            <h2>API Keys</h2>
-            <p>API keys required for AI services are stored securely in the iOS Keychain with device-only encryption. They are never stored in plain text or transmitted insecurely.</p>
+            <h2>Payments</h2>
+            <p>Apple handles Premium and its payments. We do not see your card or your bank details. The app only learns from Apple if you have Premium.</p>
 
-            <h2>Children's Privacy</h2>
-            <p>SnapSage is not directed at children under the age of 13. We do not knowingly collect information from children.</p>
+            <h2>What we do not do</h2>
+            <ul>
+                <li>No ads, and no advertising or analytics tools in the app</li>
+                <li>No tracking in other apps or on websites</li>
+                <li>No sale of your information, and no sharing with data brokers</li>
+            </ul>
+            <p>We share your information only with the companies on this page, for the reasons on this page. We expect them to protect it at least as well as this policy says. We must also give out information if the law makes us do so.</p>
+            <p>If you allow it on your iPhone, Apple can send us crash reports and usage numbers. If you test the app with TestFlight, Apple also sends us the feedback that you give there.</p>
 
-            <h2>Changes to This Policy</h2>
-            <p>We may update this privacy policy from time to time. Changes will be reflected on this page with an updated revision date.</p>
+            <h2>Your choices, and how to delete</h2>
+            <ul>
+                <li><strong>Take back your yes to the AI:</strong> open the You page and tap "Send photos and questions to the AI". Then choose "No, not now". The app sends nothing more until you say yes again.</li>
+                <li><strong>Stop using your past snaps:</strong> turn off "Use my past snaps" on the You page.</li>
+                <li><strong>Delete your snaps:</strong> tap "Delete my snaps" on the You page. This deletes your photos, answers and chats. Plans, lists and meals stay.</li>
+                <li><strong>Delete everything:</strong> tap "Delete all my data" on the You page. A few settings, the number of snaps that you used and your invite codes stay on the iPhone.</li>
+                <li><strong>Delete the app:</strong> this deletes its data from your iPhone.</li>
+            </ul>
+            <p>Some things are not deleted by this. Meals in Apple Health stay there until you delete them in the Health app. What went to Anthropic is deleted after the time above. The App Attest key on our server stays too.</p>
+            <p>Do you want to know what we have, or to ask us to delete it? Write to us. We have no account and no name for you, so we may not be able to find which data is yours. You can also have rights under the law of your country or state.</p>
+
+            <h2>Where the data goes</h2>
+            <p>Anthropic and Cloudflare can handle data in the United States and in other countries.</p>
+
+            <h2>Children</h2>
+            <p>SnapSage is not made for children under 13. We do not knowingly collect information from them. If you think that a child sent us something, please write to us.</p>
+
+            <h2>Changes</h2>
+            <p>If the app changes what it does with your information, we change this page and its date. If your photos would go to another AI company, the app asks you again first.</p>
 
             <h2>Contact</h2>
-            <p>If you have questions about this privacy policy or your data, contact us at <a href="mailto:jeevankumar.geddam@gmail.com">jeevankumar.geddam@gmail.com</a>.</p>
+            <p>Questions about your privacy? Write to <a href="mailto:jeevankumar.geddam@gmail.com">jeevankumar.geddam@gmail.com</a>.</p>
         </section>
 
         <footer>
